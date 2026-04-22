@@ -9,12 +9,12 @@ Update it whenever Chris corrects a decision or states a new preference.
 - **Firm:** CPA2Solutions
 - **Role:** CPA / firm principal
 - **Email:** cwillis@cpa2solutions.com
-- **Signature line to use in drafts:**
-  ```
-  Chris Willis, CPA
-  CPA2Solutions
-  ```
-  (Adjust once Chris confirms the exact signature he wants.)
+- **Signature:** Chris has his signature configured in Gmail already.
+  **Do not type a signature into the draft body** — it would duplicate.
+  Caveat: drafts created via the Gmail API sometimes do not auto-append
+  the web-UI signature. If Chris flags that his signature is missing on
+  the first draft, update this rule and start appending his `sendAs`
+  signature explicitly via the API.
 
 ## Voice & tone for drafts
 
